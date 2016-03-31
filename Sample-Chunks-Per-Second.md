@@ -7,7 +7,7 @@ This samples how many chunks are being loaded from the disk per second. This can
 This number is different for every server, and is dependent on how many players are exploring or how many world edit operations are going on at a given time.
 
 ## Configuration
-Located at `plugins/React/samplers/sample-chunks-per-second.yml`
+Located at `plugins/React/samplers/sample-chunk-load-per-second.yml`
 ``` YAML
 component:
   # The interval at which this sample measures. 
