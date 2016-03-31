@@ -20,7 +20,8 @@ action-cull-entities:
   # If you want more things to spawn, you might want to remove it from the cullable list.
   max-entities-per-chunk: 32
   
-  # This is the list of things react is allowed to cull. If things won't spawn, remove it from this list.
+  # This is the list of things react is allowed to cull.
+  # If things won't spawn, remove it from this list.
   cullable:
   - EXPERIENCE_ORB
   - LEASH_HITCH
