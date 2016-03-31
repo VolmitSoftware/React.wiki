@@ -7,7 +7,7 @@ This sample measures the count of chunks loaded in all worlds on the server. Thi
 This value scales with the count of players you have, plus a lot of noise from where they are (some players may share chunks) and your chunk view distance in the server configuration. As long as your server is not low on [Used Memory](Sample-Memory-Used) and your [Chunk Memory Percent](Sample-Chunk-Memory) is not more than 90%, you should be fine.
 
 ## Configuration
-Located at `plugins/React/samplers/sample-.yml`
+Located at `plugins/React/samplers/sample-chunks-loaded.yml`
 ``` YAML
 component:
   # The interval at which this sample measures. 
