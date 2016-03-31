@@ -12,3 +12,6 @@ startup:
 state:
   reloading: false
 ```
+
+## Other Configurations
+You can configure every single sampler, and action as you see fit. You can even disable them if you like. See [Samplers](Samplers) and [Reactions](Reactions)
