@@ -1,4 +1,3 @@
-## Monitoring
 React is open. You can see exactly what react sees when sampling. This can come to use when performance testing or just knowing how your server is doing. This can also be helpful when determining how much memory you are using, and if you are lagging or not over time.
 
 ## Performance Graphing
