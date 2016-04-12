@@ -29,6 +29,6 @@ Please ensure that your world edit version is up to date, as React needs to prop
 
 # If all else fails
 If all else fails, try the following
-1. Delete the React/ folder in the plugins directory, then use /react reload
-2. Submit an issue [Here](https://github.com/cyberpwnn/React/issues).
-3. Contact the developer on Skype (cyberpwn) or on [Spigot](https://www.spigotmc.org/members/cyberpwn.81187/)
+* Delete the React/ folder in the plugins directory, then use /react reload
+* Submit an issue [Here](https://github.com/cyberpwnn/React/issues).
+* Contact the developer on Skype (cyberpwn) or on [Spigot](https://www.spigotmc.org/members/cyberpwn.81187/)
