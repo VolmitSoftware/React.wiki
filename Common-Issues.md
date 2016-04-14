@@ -4,7 +4,7 @@ Although React is decent at supporting multiple versions of servers, there are a
 There are many types of bukkit flavours of bukkit which all do different things that can sometimes be unexpected. Please view the list below to see if your version is compatible.
 * Spigot (1.8/1.9) **Supported, Tested**
 * PaperSpigot (1.8/1.9) **View Below for PaperSpigot**
-* TacoSpigot (1.8/1.9) **View Below for PaperSpigot**
+* TacoSpigot (1.8/1.9) **View Below for PaperSpigot; Untested**
 * Migot (1.8) **Untested**
 * ~~Bukkit (1.7.9)~~ **Should work, Not recommended. Use Spigot.**
 * ~~CraftBukkit (1.8/1.9)~~ **Not recommended. Use Spigot**
