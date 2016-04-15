@@ -1,6 +1,4 @@
-Welcome to the React wiki!
-
-#### [Quick Start] (Quick-Start)
+### [Quick Start] (Quick-Start)
 
 ## All of It
 * [Commands & Permissions](Commands-Permissions)
