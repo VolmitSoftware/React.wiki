@@ -13,3 +13,4 @@ For React to properly fix lag and other instabilities, it is taken in the form o
 
 ## Hybrid
 * [Cull Entities](Reaction-Cull-Entities)
+* [Cull Drops](Reaction-Cull-Drops)
