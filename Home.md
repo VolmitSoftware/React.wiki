@@ -1,6 +1,8 @@
 Welcome to the React wiki!
 
-## Quick Links
+#### [Quick Start] (Quick-Start)
+
+## All of It
 * [Commands & Permissions](Commands-Permissions)
 * [Monitoring](Monitoring)
 * [Configuring](Configuring)
