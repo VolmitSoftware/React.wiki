@@ -19,6 +19,13 @@ action-cull-entities:
   # This defines the limit of how many entities can be placed in any one given chunk.
   # If you want more things to spawn, you might want to remove it from the cullable list.
   max-entities-per-chunk: 32
+
+  # Prevents entities from being spawned in large ammounts in small areas.
+  enable-entity-spawn-radius: true
+  # The radius size to check for spawns for high clustering.
+  max-entities-radius: 8
+  # The max limit for entities to spawn within the radius.
+  max-entities-per-radius: 8
   
   # This is the list of things react is allowed to cull.
   # If things won't spawn, remove it from this list.
