@@ -18,3 +18,6 @@ Once you have configured everything to your liking, go ahead and use /react relo
 
 # Monitor
 Monitoring is a core part of react, and can help you determine your server performance, and what might be causing an issue. For more information on monitoring check out the [Monitoring](Monitoring) page for more details.
+
+# Problems & Issues
+**[If you have any issues, please check this page FIRST!](https://github.com/cyberpwnn/React/wiki/Common-Issues)**. We have put a lot of work in to this, and would be happy to help you. Please view that if you have an issue!
