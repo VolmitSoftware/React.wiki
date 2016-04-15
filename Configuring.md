@@ -11,7 +11,7 @@ startup:
   skip-update-check: false
   
   # This feature uses the java Garbage Collector (GC) after startup to clear all of the
-  # Left over garbage within the memory from startup. This clears memory that isn't needed.
+  # Left over garbage within the memory from startup. This frees memory.
   prevent-memory-leaks: true
 
   # You can turn off stats here
