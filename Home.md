@@ -1,11 +1,4 @@
 # Get Started
-* [Quick Start Guide](https://cyberpwnn.gitbooks.io/react/content/)
-* [Commands & Permissions](Commands-Permissions)
-* [Monitoring](Monitoring)
-* [Configuring](Configuring)
-* [Samplers](Samplers)
-* [Reactions](Reactions)
-
 Hello there, welcome to this quick start guide. This guide will guide you through the simple setup, and configuration of React!
 
 ### Get React
