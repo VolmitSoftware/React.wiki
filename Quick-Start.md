@@ -1,6 +1,6 @@
 Hello there, welcome to this quick start guide. This guide will guide you through the simple setup, and configuration of React!
 
-* [Quick Guide](https://cyberpwnn.gitbooks.io/react/content/)
+* [Quick Start Guide](https://cyberpwnn.gitbooks.io/react/content/)
 
 # Get React
 Once you have purchased React [Here](bitly.com/react-plugin), go ahead and download the latest version, and drop it into your plugins folder as usual. Once you have done this, there are three ways you can load it in
