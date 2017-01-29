@@ -49,14 +49,23 @@ Although java can be forwards compatible, there are a lot of issues that can hap
 
 ### Minecraft Version
 Here, you can view any compatibility issues with your Minecraft version. X stands for anything. For example, 1.9.x consists of 1.9, 1.9.1, and 1.9.2. 
-#### 1.9.X
-All features of React are supported with Minecraft 1.9.x
-#### 1.8.X
-All features of React are supported with Minecraft 1.8.x
-#### 1.7.X
-All features of react work with Minecraft 1.7.x, however, some features cannot be used at the level of the newer versions of Minecraft such that:
-* Maps render very slowly. They work, but it can be difficult to read.
-* Monitoring via the Action bar does not work properly. A chat message will be sent instead
+
+| Version | Supported |
+| ------- | --------- |
+| 1.11.1  | All features of React are supported with Minecraft |
+| 1.11  | All features of React are supported with Minecraft |
+| 1.10.2  | All features of React are supported with Minecraft |
+| 1.10.1  | All features of React are supported with Minecraft |
+| 1.9.3  | All features of React are supported with Minecraft |
+| 1.9.1  | All features of React are supported with Minecraft |
+| 1.9  | All features of React are supported with Minecraft |
+| 1.8.8  | All features of React are supported with Minecraft |
+| 1.8.2  | All features of React are supported with Minecraft |
+| 1.8.1  | All features of React are supported with Minecraft |
+| 1.8  | All features of React are supported with Minecraft |
+| 1.7.10  | All features of react work with Minecraft 1.7.x, however, some features cannot be used at the level of the newer versions of Minecraft such that Maps render very slowly. They work, but it can be difficult to read, Monitoring via the Action bar does not work properly. A chat message will be sent instead |
+| Below 1.7.10  | Not supported. |
+
 
 ### World Edit Version
 Please ensure that your world edit version is up to date, as React needs to properly communicate with World Edit to determine lag sources. The current supported version of world edit is 6.1 or later. 
