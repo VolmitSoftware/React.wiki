@@ -32,7 +32,7 @@ react-remote:
     Puretie:
       password: betterPassword
       enabled: true # Notice how i have enabled this user
-  enable: false  # This also must be true to actually turn on the remote 
+  enable: true # This also must be true to actually turn on the remote 
   interval: 100
   port: 8118
 ```
