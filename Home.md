@@ -3,7 +3,7 @@ Hello there, welcome to this quick start guide. This guide will guide you throug
 
 ### Get React
 Once you have purchased React [here](https://www.bitly.com/react-plugin), go ahead and download the latest version, and drop it into your plugins folder as usual. Once you have done this, there are three ways you can load it;
-* Use [PlugMan](http://dev.bukkit.org/bukkit-plugins/plugman/) /plugman load React,
+* Use [PlugMan](http://dev.bukkit.org/bukkit-plugins/plugman/) and do `/plugman load React`,
 * reboot your server,
 * or /reload, however this is not the best idea as it is not safe for a production environment.
 
